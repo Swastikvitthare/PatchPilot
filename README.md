@@ -26,7 +26,7 @@ Test PATCHPILOT directly in your browser without local setup:
 
 ---
 
-Built by [Swastik Vitthare](https://swastikvitthare.github.io/PatchPilot/swastik-vitthare/) · [GitHub profile](https://github.com/Swastikvitthare)
+Built by [Swastik Vitthare](https://github.com/Swastikvitthare) · [About the developer](https://swastikvitthare.github.io/PatchPilot/swastik-vitthare/)
 
 ## What is PATCHPILOT?
 
