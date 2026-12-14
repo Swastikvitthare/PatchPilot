@@ -30,6 +30,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {[
                 { href: "/", label: "Home" },
+                { href: "/swastik-vitthare", label: "About Swastik Vitthare" },
                 { href: "/scanner", label: "Code Scanner" },
                 { href: "/dashboard", label: "Dashboard" },
                 { href: "/scanner?demo=true", label: "Live Demo" },

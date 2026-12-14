@@ -26,6 +26,8 @@ Test PATCHPILOT directly in your browser without local setup:
 
 ---
 
+Built by [Swastik Vitthare](https://swastikvitthare.github.io/PatchPilot/swastik-vitthare/) · [GitHub profile](https://github.com/Swastikvitthare)
+
 ## What is PATCHPILOT?
 
 PATCHPILOT is an AI-powered cybersecurity application that scans Python code for security vulnerabilities, explains them using Google Gemma 4, generates verified patches, and produces professional security reports.
